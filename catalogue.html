@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>General Catalogue</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: white;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+        
+        h2 {
+            color: black;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        
+        .catalogue-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        .catalogue-table th,
+        .catalogue-table td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+        
+        .catalogue-table th {
+            background-color: #f0f0f0;
+            font-weight: bold;
+            text-align: center;
+        }
+        
+        .cover-image {
+            width: 80px;
+            height: 100px;
+            background-color: #e0e0e0;
+            border: 1px solid #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            text-align: center;
+            color: #666;
+        }
+        
+        .book-title {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .book-author {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        
+        .book-category {
+            color: #888;
+            font-size: 12px;
+        }
+        
+        .price {
+            font-weight: bold;
+            color: #2e7d32;
+            font-size: 16px;
+        }
+        
+        .add-to-cart-btn {
+            background-color: #FF8C00;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+        
+        .add-to-cart-btn:hover {
+            background-color: #e67e00;
+        }
+        
+        .department-links {
+            margin-bottom: 20px;
+        }
+        
+        .department-links a {
+            color: blue;
+            text-decoration: underline;
+            margin-right: 15px;
+        }
+        
+        .department-links a:hover {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h2>Book Catalogue</h2>
+    
+    <div class="department-links">
+        <strong>Quick Navigation:</strong>
+        <a href="cse.html" target="rightFrame">CSE</a>
+        <a href="ece.html" target="rightFrame">ECE</a>
+        <a href="eee.html" target="rightFrame">EEE</a>
+        <a href="civil.html" target="rightFrame">CIVIL</a>
+    </div>
+    
+    <table class="catalogue-table">
+        <thead>
+            <tr>
+                <th>Cover Page</th>
+                <th>Description</th>
+                <th>Price</th>
+                <th>Add to Cart</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <div class="cover-image">
+                        Book<br>Cover<br>Image
+                    </div>
+                </td>
+                <td>
+                    <div class="book-title">Introduction to Algorithms</div>
+                    <div class="book-author">by Thomas H. Cormen, Charles E. Leiserson</div>
+                    <div class="book-category">Computer Science & Engineering</div>
+                    <p>Comprehensive introduction to the modern study of computer algorithms. Covers a broad range of algorithms in depth, yet makes their design and analysis accessible.</p>
+                </td>
+                <td>
+                    <div class="price">₹2,899</div>
+                </td>
+                <td>
+                    <button class="add-to-cart-btn" onclick="addToCart('Introduction to Algorithms', 2899)">Add to Cart</button>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="cover-image">
+                        Book<br>Cover<br>Image
+                    </div>
+                </td>
+                <td>
+                    <div class="book-title">Digital Design</div>
+                    <div class="book-author">by M. Morris Mano, Michael D. Ciletti</div>
+                    <div class="book-category">Electronics & Communication</div>
+                    <p>Provides a systematic introduction to digital design concepts and practical considerations. Covers combinational and sequential logic design.</p>
+                </td>
+                <td>
+                    <div class="price">₹2,299</div>
+                </td>
+                <td>
+                    <button class="add-to-cart-btn" onclick="addToCart('Digital Design', 2299)">Add to Cart</button>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="cover-image">
+                        Book<br>Cover<br>Image
+                    </div>
+                </td>
+                <td>
+                    <div class="book-title">Power System Analysis</div>
+                    <div class="book-author">by Hadi Saadat</div>
+                    <div class="book-category">Electrical & Electronics</div>
+                    <p>Comprehensive coverage of power system analysis including load flow, fault analysis, and stability studies with practical applications.</p>
+                </td>
+                <td>
+                    <div class="price">₹2,799</div>
+                </td>
+                <td>
+                    <button class="add-to-cart-btn" onclick="addToCart('Power System Analysis', 2799)">Add to Cart</button>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="cover-image">
+                        Book<br>Cover<br>Image
+                    </div>
+                </td>
+                <td>
+                    <div class="book-title">Structural Analysis</div>
+                    <div class="book-author">by R.C. Hibbeler</div>
+                    <div class="book-category">Civil Engineering</div>
+                    <p>Comprehensive treatment of structural analysis concepts including trusses, beams, frames, and deflection analysis methods.</p>
+                </td>
+                <td>
+                    <div class="price">₹2,899</div>
+                </td>
+                <td>
+                    <button class="add-to-cart-btn" onclick="addToCart('Structural Analysis', 2899)">Add to Cart</button>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="cover-image">
+                        Book<br>Cover<br>Image
+                    </div>
+                </td>
+                <td>
+                    <div class="book-title">Operating System Concepts</div>
+                    <div class="book-author">by Abraham Silberschatz, Peter Galvin</div>
+                    <div class="book-category">Computer Science & Engineering</div>
+                    <p>Essential concepts of operating systems including process management, memory management, file systems, and distributed systems.</p>
+                </td>
+                <td>
+                    <div class="price">₹2,999</div>
+                </td>
+                <td>
+                    <button class="add-to-cart-btn" onclick="addToCart('Operating System Concepts', 2999)">Add to Cart</button>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div class="cover-image">
+                        Book<br>Cover<br>Image
+                    </div>
+                </td>
+                <td>
+                    <div class="book-title">Communication Systems</div>
+                    <div class="book-author">by Simon Haykin</div>
+                    <div class="book-category">Electronics & Communication</div>
+                    <p>Modern approach to communication systems covering analog and digital communications, modulation techniques, and signal processing.</p>
+                </td>
+                <td>
+                    <div class="price">₹2,499</div>
+                </td>
+                <td>
+                    <button class="add-to-cart-btn" onclick="addToCart('Communication Systems', 2499)">Add to Cart</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <script>
+        function addToCart(bookTitle, price) {
+            alert('Added "' + bookTitle + '" to cart for ₹' + price.toLocaleString() + '!');
+        }
+    </script>
+</body>
+</html>
